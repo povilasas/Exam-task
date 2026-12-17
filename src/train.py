@@ -6,9 +6,8 @@ import torch
 
 from . import config as C
 from .models.networks import build
-from .utils import set_seed
-
-torch.set_num_threads(max(1, torch.get_num_threads()))
+from .utils import log, set_seed
+import time
 
 
 class Scaler:
@@ -39,6 +38,7 @@ def _gather(Xt, ci, ti, offs):
 def train(method, cfg, Xtr, Xva, seed, max_epochs=None, patience=None, early_stop=True, log_rows=None, tag=None):
     """Xtr, Xva: (clips, T, F) already scaled. Returns the trained model (best epoch)."""
     set_seed(seed)
+    t0 = time.time()
     model = build(method, cfg)
     offs = model.offsets()
     span = len(offs)
@@ -89,6 +89,8 @@ def train(method, cfg, Xtr, Xva, seed, max_epochs=None, patience=None, early_sto
     if early_stop and best_state is not None:
         model.load_state_dict(best_state)
     model.eval()
+    log("    trained %s %s: %d epochs, best val loss %.4f, %.0f s" % (
+        method, " ".join("%s=%s" % kv for kv in (tag or {}).items() if kv[0] != "method"), ep + 1, best, time.time() - t0))
     return model
 
 

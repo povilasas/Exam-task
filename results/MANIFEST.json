@@ -1,0 +1,31 @@
+{
+ "archive": "-6_dB_valve.zip",
+ "zenodo_record": "3384388",
+ "url": "https://zenodo.org/api/records/3384388/files/-6_dB_valve.zip/content",
+ "size_bytes": 8037536346,
+ "md5_published": "fdfaf185fea61b21e11952a070a4ada7",
+ "md5_local": "fdfaf185fea61b21e11952a070a4ada7",
+ "verified": true,
+ "access_date": "2026-12-17T19:19:59.561+00:00",
+ "counts": {
+  "id_00": {
+   "normal": 991,
+   "abnormal": 119
+  },
+  "id_02": {
+   "normal": 708,
+   "abnormal": 120
+  },
+  "id_04": {
+   "normal": 1000,
+   "abnormal": 120
+  },
+  "id_06": {
+   "normal": 992,
+   "abnormal": 120
+  }
+ },
+ "excluded": [],
+ "n_files": 4170,
+ "n_excluded": 0
+}

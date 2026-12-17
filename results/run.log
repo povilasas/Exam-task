@@ -1,0 +1,15 @@
+2026-12-17T19:19:40.664+00:00  === run_all start (smoke=False) ===
+2026-12-17T19:19:59.562+00:00  archive verified, MD5 fdfaf185fea61b21e11952a070a4ada7
+2026-12-17T19:21:45.060+00:00  inventory: 4170 files, 0 excluded
+2026-12-17T19:21:45.078+00:00  check V4: PASS (found {'id_00': {'normal': 991, 'abnormal': 119}, 'id_02': {'normal': 708, 'abnormal': 120}, 'id_04': {'normal': 1000, 'abnormal': 120}, 'id_06': {'normal': 992, 'abnormal': 120}}; published {'id_00': (991, 119), 'id_02': (708, 120), 'id_04': (1000, 120), 'id_06': (992, 120)})
+2026-12-17T19:23:29.074+00:00  features cached for id_00: 1110 clips
+2026-12-17T19:24:39.380+00:00  features cached for id_02: 828 clips
+2026-12-17T19:26:14.779+00:00  features cached for id_04: 1120 clips
+2026-12-17T19:27:52.981+00:00  features cached for id_06: 1112 clips
+2026-12-17T19:27:54.907+00:00  check V1: PASS (no file in two partitions, all splits)
+2026-12-17T19:27:54.908+00:00  check V2: PASS (first clip dropped exactly at every partition boundary, block splits)
+2026-12-17T19:27:54.928+00:00  check V3: PASS (loader refused to return test rows before frozen.json existed)
+2026-12-17T19:28:18.215+00:00  audit: mean microphone NCC 0.706; S0 non-test AUC {'id_00': 0.0, 'id_02': 0.944, 'id_04': 0.649, 'id_06': 0.364}
+2026-12-17T19:41:46.062+00:00  tune S-A trial 0: ok 0.6026
+2026-12-17T19:49:53.086+00:00  tune S-A trial 1: ok 0.5545
+2026-12-17T19:56:39.063+00:00  tune S-A trial 2: ok 0.6139

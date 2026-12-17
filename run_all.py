@@ -16,7 +16,10 @@ def main():
         pass
     ap = argparse.ArgumentParser()
     ap.add_argument("--smoke", action="store_true", help="run on synthetic data with tiny settings")
+    ap.add_argument("--threads", type=int, default=4, help="CPU threads for training the small networks (default 4)")
     args = ap.parse_args()
+    import torch
+    torch.set_num_threads(max(1, args.threads))
     if args.smoke:
         C.apply_smoke()
         C.DATA_DIR, C.CACHE_DIR, C.RESULTS = C.ROOT / "smoke_data", C.ROOT / "smoke_cache", C.ROOT / "smoke_results"

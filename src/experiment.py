@@ -66,11 +66,18 @@ def sample_configs(space, cycle_key, n, seed):
 
 
 def tune(split, train_log):
+    part_path = C.RESULTS / "tuning_partial.csv"
+    done = pd.read_csv(part_path).to_dict("records") if part_path.exists() else []
     rows = []
     best = {}
     for method, space, ck in (("S-A", C.AE_SPACE, "frames"), ("S-B", C.IDNN_SPACE, "context")):
         cfgs = sample_configs(space, ck, C.N_TUNE, C.SAMPLER_SEED)
         for t, cfg in enumerate(cfgs):
+            prev = [r for r in done if r["method"] == method and r["trial"] == t and r["config"] == json.dumps(cfg)]
+            if prev:
+                rows.append(prev[0]); log("tune %s trial %d: already done (%.4f)" % (method, t, prev[0]["mean_val_auc"]))
+                continue
+            log("tune %s trial %d/%d: %s" % (method, t, len(cfgs) - 1, json.dumps(cfg)))
             c0 = time.process_time()
             res = {"method": method, "trial": t, "config": json.dumps(cfg)}
             try:
@@ -88,6 +95,7 @@ def tune(split, train_log):
                 res["mean_val_auc"] = np.nan
             res["cpu_s"] = round(time.process_time() - c0, 1)
             rows.append(res)
+            pd.DataFrame(rows).to_csv(part_path, index=False)
             log("tune %s trial %d: %s %.4f" % (method, t, res["status"], res["mean_val_auc"]))
         ok = [r for r in rows if r["method"] == method and r["status"] == "ok"]
         best[method] = json.loads(max(ok, key=lambda r: r["mean_val_auc"])["config"])

@@ -38,12 +38,16 @@ def features(X, lo, hi, batch=64):
     imgs = np.clip((P.reshape(n * p, *P.shape[2:]) - lo) / (hi - lo), 0, 1)
     cmap = colormaps["viridis"]
     net = resnet()
+    import os
+    n_thr = torch.get_num_threads()
+    torch.set_num_threads(os.cpu_count() or n_thr)
     out = []
     for k in range(0, len(imgs), batch):
         rgb = cmap(imgs[k:k + batch].transpose(0, 2, 1)[:, ::-1])[..., :3]   # bands as rows, low freq at bottom
         t = torch.from_numpy(np.ascontiguousarray(rgb, dtype=np.float32)).permute(0, 3, 1, 2)
         t = torch.nn.functional.interpolate(t, size=(224, 224), mode="bilinear", align_corners=False)
         out.append(net((t - IMNET_MEAN) / IMNET_STD).numpy())
+    torch.set_num_threads(n_thr)
     return np.concatenate(out).reshape(n, p, -1)
 
 

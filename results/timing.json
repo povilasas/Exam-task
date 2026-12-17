@@ -1,0 +1,22 @@
+{
+ "download": {
+  "cpu_s": 17.6,
+  "wall_s": 18.9
+ },
+ "inventory": {
+  "cpu_s": 103.1,
+  "wall_s": 105.5
+ },
+ "features": {
+  "cpu_s": 1599.8,
+  "wall_s": 368.0
+ },
+ "audit": {
+  "cpu_s": 20.0,
+  "wall_s": 23.3
+ },
+ "tuning": {
+  "cpu_s": 21942.5,
+  "wall_s": 1888.6
+ }
+}

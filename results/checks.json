@@ -1,0 +1,18 @@
+{
+ "V4": {
+  "pass": true,
+  "detail": "found {'id_00': {'normal': 991, 'abnormal': 119}, 'id_02': {'normal': 708, 'abnormal': 120}, 'id_04': {'normal': 1000, 'abnormal': 120}, 'id_06': {'normal': 992, 'abnormal': 120}}; published {'id_00': (991, 119), 'id_02': (708, 120), 'id_04': (1000, 120), 'id_06': (992, 120)}"
+ },
+ "V1": {
+  "pass": true,
+  "detail": "no file in two partitions, all splits"
+ },
+ "V2": {
+  "pass": true,
+  "detail": "first clip dropped exactly at every partition boundary, block splits"
+ },
+ "V3": {
+  "pass": true,
+  "detail": "loader refused to return test rows before frozen.json existed"
+ }
+}

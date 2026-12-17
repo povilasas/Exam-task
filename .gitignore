@@ -1,4 +1,8 @@
 .venv/
 data/
 cache/
+smoke_data/
+smoke_cache/
+smoke_results/
 __pycache__/
+.pytest_cache/

@@ -1,0 +1,51 @@
+{
+ "settings": {
+  "S-A": {
+   "frames": 3,
+   "hidden": 128,
+   "bottleneck": 16,
+   "lr": 0.001,
+   "batch": 512
+  },
+  "S-B": {
+   "context": 6,
+   "hidden": 64,
+   "bottleneck": 32,
+   "lr": 0.003,
+   "batch": 512
+  },
+  "q": 0.05,
+  "S-C": {
+   "pca": 64,
+   "components": 8,
+   "covariance": "full"
+  },
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "split_seeds": [
+   0,
+   1,
+   2
+  ],
+  "split_fingerprints": {
+   "seed0": "68257b4f8826c84fa0b3255c21533ea7f9deda936a610f2613e0fe12037ad06d",
+   "seed1": "2dd58ebf3200212e1a4adf3cf541feb14f1d9c06f4fe89af093774f748275a32",
+   "seed2": "96dfc0190fdf009491a1491ec41719093237e0d6c27a4249473fb839ca038338",
+   "random": "1b5075b304007767a42ffcd3f69ffdf4575a9e1d9b9c28a87d3c0e772938c01b"
+  },
+  "max_epochs": 100,
+  "patience": 5,
+  "thresh_q": 0.95,
+  "I3_kept": true,
+  "image_weights": "IMAGENET1K_V1",
+  "smoke": false
+ },
+ "sha256": "a350fd8254550b207c9a0192c5ba6ad1e220f2dfe111c319314f2adfbb5f51cd",
+ "commit": "e6c284fc01cfe31891d2aa918bb0d8f5b6f2f728",
+ "time": "2026-12-18T00:13:16.186+00:00"
+}

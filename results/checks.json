@@ -14,5 +14,53 @@
  "V3": {
   "pass": true,
   "detail": "loader refused to return test rows before frozen.json existed"
+ },
+ "V8": {
+  "pass": true,
+  "detail": "official-protocol S-A valve mean 0.490 vs published 0.53 +/- 0.05; per valve {'id_00': 0.414, 'id_02': 0.587, 'id_04': 0.441, 'id_06': 0.517}"
+ },
+ "V5": {
+  "pass": true,
+  "detail": "mean AUC with shuffled validation labels 0.503"
+ },
+ "V12": {
+  "pass": true,
+  "detail": "two trainings of S-B with seed 0 on id_00 give identical residuals"
+ },
+ "V6": {
+  "pass": true,
+  "detail": "IDNN-R score rose for 100.0 % of 96 validation normals with 3 synthetic 20-ms clicks (id_00)"
+ },
+ "V13": {
+  "pass": true,
+  "detail": "frozen 2026-12-18T00:13:16.186+00:00, commit e6c284fc01cfe31891d2aa918bb0d8f5b6f2f728; first test read 2026-12-18T00:13:16.253+00:00"
+ },
+ "V3_pytest": {
+  "pass": true,
+  "detail": "1 pytest case(s): PASSED"
+ },
+ "V7_pytest": {
+  "pass": true,
+  "detail": "8 pytest case(s): PASSED, PASSED, PASSED, PASSED, PASSED, PASSED, PASSED, PASSED"
+ },
+ "V9_pytest": {
+  "pass": true,
+  "detail": "1 pytest case(s): PASSED"
+ },
+ "V10_pytest": {
+  "pass": true,
+  "detail": "1 pytest case(s): PASSED"
+ },
+ "V11_pytest": {
+  "pass": true,
+  "detail": "1 pytest case(s): PASSED"
+ },
+ "V12_pytest": {
+  "pass": true,
+  "detail": "1 pytest case(s): PASSED"
+ },
+ "V14_pytest": {
+  "pass": true,
+  "detail": "2 pytest case(s): PASSED, PASSED"
  }
 }

@@ -1,22 +1,46 @@
 {
  "download": {
-  "cpu_s": 17.6,
-  "wall_s": 18.9
+  "cpu_s": 0.0,
+  "wall_s": 0.5
  },
  "inventory": {
-  "cpu_s": 103.1,
-  "wall_s": 105.5
+  "cpu_s": 0.0,
+  "wall_s": 0.0
  },
  "features": {
-  "cpu_s": 1599.8,
-  "wall_s": 368.0
+  "cpu_s": 0.0,
+  "wall_s": 0.0
  },
  "audit": {
   "cpu_s": 20.0,
   "wall_s": 23.3
  },
  "tuning": {
-  "cpu_s": 21942.5,
-  "wall_s": 1888.6
+  "cpu_s": 62534.9,
+  "wall_s": 15172.9
+ },
+ "R1": {
+  "cpu_s": 12021.4,
+  "wall_s": 2769.9
+ },
+ "R2": {
+  "cpu_s": 5622.9,
+  "wall_s": 1419.5
+ },
+ "R3": {
+  "cpu_s": 2952.1,
+  "wall_s": 745.6
+ },
+ "R4": {
+  "cpu_s": 2886.3,
+  "wall_s": 729.5
+ },
+ "R5": {
+  "cpu_s": 6617.5,
+  "wall_s": 1671.2
+ },
+ "statistics": {
+  "cpu_s": 73.3,
+  "wall_s": 74.6
  }
 }

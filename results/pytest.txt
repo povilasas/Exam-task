@@ -1,0 +1,30 @@
+................                                                         [100%]
+=================================== PASSES ====================================
+_________________________ test_v11_overfit_tiny_batch _________________________
+---------------------------- Captured stdout call -----------------------------
+2026-12-18T02:17:38.750+00:00      trained S-B : 200 epochs, best val loss inf, 1 s
+_______________________ test_v12_same_seed_same_scores ________________________
+---------------------------- Captured stdout call -----------------------------
+2026-12-18T02:17:38.822+00:00      trained S-B : 3 epochs, best val loss 0.9730, 0 s
+2026-12-18T02:17:38.871+00:00      trained S-B : 3 epochs, best val loss 0.9730, 0 s
+_________________________ test_v3_test_loader_locked __________________________
+---------------------------- Captured stdout call -----------------------------
+2026-12-18T02:17:39.696+00:00  settings frozen, hash 613fe5aa6534, commit e6c284fc01cfe31891d2aa918bb0d8f5b6f2f728
+=========================== short test summary info ===========================
+PASSED tests/test_checks.py::test_v7_level_and_snr
+PASSED tests/test_checks.py::test_v7_cosine_ncc_loss
+PASSED tests/test_checks.py::test_v7_auc_matches_example_and_sklearn
+PASSED tests/test_checks.py::test_v7_pauc_own_and_sklearn_differ
+PASSED tests/test_checks.py::test_v7_threshold_rates_ppv
+PASSED tests/test_checks.py::test_v7_seed_stats_and_se
+PASSED tests/test_checks.py::test_v7_spearman_and_checks_metrics
+PASSED tests/test_checks.py::test_v7_top_q_pooling_example
+PASSED tests/test_checks.py::test_v9_frames_and_sine_band
+PASSED tests/test_checks.py::test_v10_corrupt_and_wrong_format_raise
+PASSED tests/test_checks.py::test_v11_overfit_tiny_batch
+PASSED tests/test_checks.py::test_v12_same_seed_same_scores
+PASSED tests/test_checks.py::test_v3_test_loader_locked
+PASSED tests/test_checks.py::test_v1_v2_block_split_properties
+PASSED tests/test_checks.py::test_v14_public_ids_only
+PASSED tests/test_checks.py::test_v14_test_set_share_of_faults
+16 passed in 23.59s
